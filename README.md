@@ -184,7 +184,7 @@ A number answers with one of:
 
 | `status` | Meaning |
 |---|---|
-| `account` | The chart keeps an active account there — the only answer that may be booked on. Comes with name, account type, the booking purposes it answers (with their conditions) and taxonomy position. |
+| `account` | The chart keeps an active account there — the only answer that may be booked on. Comes with name, account type, the booking purposes it answers (with their conditions), its taxonomy position and — where the chart states one — `otherSide`: the position a balance on the other side stands on (an overdrawn bank account among the liabilities to banks), with whether the account or its edition's default states it. |
 | `quantity` | The chart keeps an active account there that counts a quantity — selling days, persons, square metres — not money (BLNR-2244). The journal books money: it is never booked on. |
 | `inactive` | The platform keeps the account, but it is no longer booked on. |
 | `reserved` | DATEV reserves the number (with the block and the page of the publication). Not an account. |
